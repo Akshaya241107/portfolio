@@ -1,0 +1,201 @@
+<html>
+<head>
+<title>Akshaya Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background:rgb(247, 246, 253);
+}
+
+nav{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+
+.hero{
+    height:20vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    background:darkslateblue;
+    color:white;
+}
+
+.hero h1{
+    font-size:5rem;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:2rem ;
+}
+
+
+section{
+    padding:60px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+
+.about{
+    text-align:center;
+    line-height:1.8;
+    font-size: 160%;
+       font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(111, 115, 240, 0.732);
+    font-weight: bolder;
+}
+
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(68, 35, 176, 0.1);
+    height: 100px;
+    text-align: center;
+    color: darkblue;
+}
+
+.contact{
+    text-align:center;
+    font-size: medium;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Akshaya</h2>
+
+    <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projec.html">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Hello, I'm Akshaya</h1>
+    <p>Student - B.tech ADS</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about">
+        <p>
+            I am a passionate Web Development Intern.
+            I enjoy creating responsive websites using
+            HTML, CSS, JavaScript and modern web technologies.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">JAVA</div>
+        <div class="skill">Python</div>
+        <div class="skill">C++</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio website.</p>
+        </div>
+
+        <div class="project">
+            <h3>Landing Page</h3>
+            <p>Modern responsive landing page design.</p>
+        </div>
+
+        <div class="project">
+            <h3>Student Management</h3>
+            <p>Basic CRUD application using SQL.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact">
+        <p>Email : akshkathir2427@gmail.com</p>
+        <p>LinkedIn : #</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Akshaya | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
